@@ -1,0 +1,460 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Admin User",
+      "email": "admin@example.com",
+      "password": "password123",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "name": "Rajesh Kumar",
+      "email": "rajesh.kumar@gmail.com",
+      "password": "password123",
+      "role": "donor"
+    },
+    {
+      "id": "3",
+      "name": "Priya Sharma",
+      "email": "priya.sharma@gmail.com",
+      "password": "password123",
+      "role": "recipient"
+    },
+    {
+      "id": "4",
+      "name": "Amit Patel",
+      "email": "amit.patel@gmail.com",
+      "password": "password123",
+      "role": "donor"
+    },
+    {
+      "id": "5",
+      "name": "Lavanya",
+      "email": "lavanya@gmail.com",
+      "password": "password123",
+      "role": "donor"
+    },
+    {
+      "id": "6",
+      "name": "Vikram Singh",
+      "email": "vikram.singh@gmail.com",
+      "password": "password123",
+      "role": "donor"
+    },
+    {
+      "id": "7",
+      "name": "Ananya Iyer",
+      "email": "ananya.iyer@gmail.com",
+      "password": "password123",
+      "role": "recipient"
+    },
+    {
+      "id": "8",
+      "name": "Arjun Mehta",
+      "email": "arjun.mehta@gmail.com",
+      "password": "password123",
+      "role": "donor"
+    },
+    {
+      "id": "9",
+      "name": "Kavya Nair",
+      "email": "kavya.nair@gmail.com",
+      "password": "password123",
+      "role": "recipient"
+    },
+    {
+      "id": "10",
+      "name": "Rohan Gupta",
+      "email": "rohan.gupta@gmail.com",
+      "password": "password123",
+      "role": "donor"
+    },
+    {
+      "id": "f599",
+      "role": "donor",
+      "name": "KL2400031799",
+      "email": "2400032309@kluniversity.in",
+      "password": "123456"
+    },
+    {
+      "id": "9a37",
+      "role": "recipient",
+      "name": "KL2400031798",
+      "email": "2400031798@kluniversity.in",
+      "password": "987654"
+    },
+    {
+      "id": "bf55",
+      "role": "donor",
+      "name": "Lalith",
+      "email": "2400032319@kluniversity.in",
+      "password": "123456"
+    },
+    {
+      "id": "5293",
+      "role": "donor",
+      "name": "Lalith kumar",
+      "email": "2400031309@kluniversity.in",
+      "password": "123456"
+    },
+    {
+      "id": "8f71",
+      "role": "recipient",
+      "name": "Manoj",
+      "email": "24000313309@kluniversity.in",
+      "password": "123456"
+    },
+    {
+      "id": "1f66",
+      "role": "donor",
+      "name": "Manoj",
+      "email": "240003139309@kluniversity.in",
+      "password": "123456"
+    },
+    {
+      "id": "2c3b",
+      "role": "recipient",
+      "name": "Lalith kumar",
+      "email": "240003133909@kluniversity.in",
+      "password": "123456"
+    },
+    {
+      "id": "34e6",
+      "role": "recipient",
+      "name": "Lalith kumar",
+      "email": "240003133049@kluniversity.in",
+      "password": "123456"
+    },
+    {
+      "id": "bfcf",
+      "role": "donor",
+      "name": "KL2400031799",
+      "email": "240003123309@kluniversity.in",
+      "password": "123456"
+    }
+  ],
+  "items": [
+    {
+      "id": "1",
+      "donorId": "2",
+      "name": "Rice Bags",
+      "category": "food",
+      "quantity": 50,
+      "description": "25kg rice bags for families in need",
+      "status": "approved",
+      "date": "2025-11-20"
+    },
+    {
+      "id": "2",
+      "donorId": "4",
+      "name": "Winter Blankets",
+      "category": "clothes",
+      "quantity": 30,
+      "description": "Warm blankets for winter season",
+      "status": "approved",
+      "date": "2025-11-22"
+    },
+    {
+      "id": "3",
+      "donorId": "5",
+      "name": "School Supplies",
+      "category": "education",
+      "quantity": 100,
+      "description": "Notebooks, pens, and pencils for students",
+      "status": "approved",
+      "date": "2025-11-23"
+    },
+    {
+      "id": "4",
+      "donorId": "6",
+      "name": "Cooking Oil",
+      "category": "food",
+      "quantity": 20,
+      "description": "5L cooking oil bottles",
+      "status": "approved",
+      "date": "2025-11-24"
+    },
+    {
+      "id": "5",
+      "donorId": "8",
+      "name": "Children's Clothes",
+      "category": "clothes",
+      "quantity": 40,
+      "description": "Gently used children's clothing",
+      "status": "approved",
+      "date": "2025-11-25"
+    },
+    {
+      "id": "6",
+      "donorId": "10",
+      "name": "Medical Kits",
+      "category": "medical",
+      "quantity": 15,
+      "description": "First aid kits with basic medicines",
+      "status": "approved",
+      "date": "2025-11-26"
+    },
+    {
+      "id": "7",
+      "donorId": "2",
+      "name": "Dal Packets",
+      "category": "food",
+      "quantity": 60,
+      "description": "1kg dal packets - mixed varieties",
+      "status": "approved",
+      "date": "2025-11-27"
+    },
+    {
+      "id": "8",
+      "donorId": "5",
+      "name": "Women's Sarees",
+      "category": "clothes",
+      "quantity": 25,
+      "description": "Traditional sarees in good condition",
+      "status": "pending",
+      "date": "2025-11-28"
+    },
+    {
+      "id": "989e",
+      "description": "Donating the shirts",
+      "quantity": 10,
+      "category": "clothes",
+      "name": "Shirts",
+      "donorId": "5293",
+      "status": "pending",
+      "date": "2025-11-29"
+    },
+    {
+      "id": "ec4e",
+      "description": "Donating the watches",
+      "quantity": 5,
+      "category": "others",
+      "name": "watches",
+      "donorId": "5293",
+      "status": "pending",
+      "date": "2025-11-29"
+    },
+    {
+      "id": "1efb",
+      "description": "Donating the medicines",
+      "quantity": 50,
+      "category": "medicine",
+      "name": "Dolo 650",
+      "donorId": "5293",
+      "status": "pending",
+      "date": "2025-11-29"
+    },
+    {
+      "id": "f672",
+      "description": "Donating medicines",
+      "quantity": 50,
+      "category": "medicine",
+      "name": "Dolo 650",
+      "donorId": "1f66",
+      "status": "pending",
+      "date": "2025-11-29"
+    },
+    {
+      "id": "a5bb",
+      "description": "mhVDMHE",
+      "quantity": 50,
+      "category": "clothes",
+      "name": "Dolo 650",
+      "donorId": "bfcf",
+      "status": "pending",
+      "date": "2025-11-29"
+    },
+    {
+      "id": "494a",
+      "description": "mjueyxfjty",
+      "quantity": 50,
+      "category": "medicine",
+      "name": "Dolo 650",
+      "donorId": "ibii6lktz",
+      "status": "pending",
+      "date": "2025-11-29"
+    },
+    {
+      "id": "9ab3",
+      "description": "Donating the rice",
+      "quantity": 10,
+      "category": "food",
+      "name": "Rice",
+      "donorId": "ngx1efwbh",
+      "status": "pending",
+      "date": "2025-11-29"
+    },
+    {
+      "id": "806d",
+      "description": "Donating the shirts",
+      "quantity": 15,
+      "category": "clothes",
+      "name": "Shirts ",
+      "donorId": "ngx1efwbh",
+      "status": "pending",
+      "date": "2025-11-29"
+    },
+    {
+      "id": "6580",
+      "description": "Donating the Vegetables",
+      "quantity": 34,
+      "category": "food",
+      "name": "Vegetables",
+      "donorId": "ngx1efwbh",
+      "status": "pending",
+      "date": "2025-11-29"
+    },
+    {
+      "id": "dcf5",
+      "description": "Donating Vegetables",
+      "quantity": 44,
+      "category": "medicine",
+      "name": "Vegetables",
+      "donorId": "ngx1efwbh",
+      "status": "pending",
+      "date": "2025-11-29"
+    }
+  ],
+  "requests": [
+    {
+      "id": "1",
+      "recipientId": "3",
+      "itemId": "1",
+      "quantity": 5,
+      "reason": "Need rice for family of 6 members",
+      "status": "approved",
+      "date": "2025-11-21",
+      "itemName": "Rice Bags"
+    },
+    {
+      "id": "2",
+      "recipientId": "7",
+      "itemId": "2",
+      "quantity": 3,
+      "reason": "Winter is approaching, need blankets",
+      "status": "approved",
+      "date": "2025-11-23",
+      "itemName": "Winter Blankets"
+    },
+    {
+      "id": "3",
+      "recipientId": "9",
+      "itemId": "3",
+      "quantity": 10,
+      "reason": "Children need school supplies for new semester",
+      "status": "approved",
+      "date": "2025-11-24",
+      "itemName": "School Supplies"
+    },
+    {
+      "id": "4",
+      "recipientId": "3",
+      "itemId": "4",
+      "quantity": 2,
+      "reason": "Cooking oil for monthly needs",
+      "status": "pending",
+      "date": "2025-11-25",
+      "itemName": "Cooking Oil"
+    },
+    {
+      "id": "5",
+      "recipientId": "7",
+      "itemId": "5",
+      "quantity": 5,
+      "reason": "Clothes for my three children",
+      "status": "approved",
+      "date": "2025-11-26",
+      "itemName": "Children's Clothes"
+    },
+    {
+      "id": "590b",
+      "reason": "I need food",
+      "quantity": 10,
+      "itemId": "1",
+      "recipientId": "9a37",
+      "status": "pending",
+      "date": "2025-11-29",
+      "itemName": "Rice Bags"
+    },
+    {
+      "id": "50da",
+      "reason": "I just need it",
+      "quantity": 35,
+      "itemId": "5",
+      "recipientId": "8f71",
+      "status": "pending",
+      "date": "2025-11-29",
+      "itemName": "Children's Clothes"
+    },
+    {
+      "id": "084e",
+      "reason": "needed",
+      "quantity": 40,
+      "itemId": "1",
+      "recipientId": "0u13sst5w",
+      "status": "pending",
+      "date": "2025-11-29",
+      "itemName": "Rice Bags"
+    },
+    {
+      "id": "2f04",
+      "reason": "needed",
+      "quantity": 23,
+      "itemId": "3",
+      "recipientId": "0u13sst5w",
+      "status": "pending",
+      "date": "2025-11-29",
+      "itemName": "School Supplies"
+    }
+  ],
+  "drives": [
+    {
+      "id": "1",
+      "title": "Kerala Flood Relief 2025",
+      "description": "Collecting essential items for flood-affected families in Kerala",
+      "startDate": "2025-11-01",
+      "endDate": "2025-12-15",
+      "status": "active"
+    },
+    {
+      "id": "2",
+      "title": "Winter Warmth Campaign",
+      "description": "Distributing blankets and warm clothes to homeless in Delhi",
+      "startDate": "2025-11-10",
+      "endDate": "2025-12-31",
+      "status": "active"
+    },
+    {
+      "id": "3",
+      "title": "Education for All",
+      "description": "Providing school supplies to underprivileged children",
+      "startDate": "2025-11-15",
+      "endDate": "2025-12-20",
+      "status": "active"
+    }
+  ],
+  "successStories": [
+    {
+      "id": "1",
+      "name": "Lakshmi Devi",
+      "story": "Thanks to the donation platform, my children received school supplies. Now they can study without worrying about books and stationery.",
+      "location": "Mumbai, Maharashtra",
+      "image": "https://via.placeholder.com/150"
+    },
+    {
+      "id": "2",
+      "name": "Ramesh Kumar",
+      "story": "The winter blankets we received helped our family stay warm during the cold nights. We are forever grateful.",
+      "location": "Delhi, NCR",
+      "image": "https://via.placeholder.com/150"
+    },
+    {
+      "id": "3",
+      "name": "Meera Iyer",
+      "story": "During the flood, we lost everything. The food packets and medical kits we received were lifesaving.",
+      "location": "Kochi, Kerala",
+      "image": "https://via.placeholder.com/150"
+    }
+  ]
+}
